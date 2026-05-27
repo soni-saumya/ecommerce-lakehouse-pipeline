@@ -1,0 +1,10 @@
+pycache__/
+*.pyc
+.env
+.vscode/
+logs/
+airflow/logs/
+data/
+*.csv
+*.parquet
+*.delta
