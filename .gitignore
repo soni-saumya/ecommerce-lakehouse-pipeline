@@ -1,10 +1,53 @@
-pycache__/
+# Python
+__pycache__/
 *.pyc
-.env
-.vscode/
-logs/
-airflow/logs/
+
+# Virtual Environments
+venv/
+env/
+airflow_env/
+
+# Spark
+spark-warehouse/
+
+# Delta Lake
+_delta_log/
+
+# Data
 data/
-*.csv
+
+# Checkpoints
+checkpoints/
+
+# Parquet
 *.parquet
-*.delta
+
+# CRC
+*.crc
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/# Data
+data/
+_delta_log/
+checkpoints/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Logs
+logs/
+
+# JDBC drivers
+jars/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
